@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="DJ hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a2a"/>
+      <stop offset="100%" stop-color="#12364d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#1de3cf" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#1de3cf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="350" cy="240" r="420" fill="url(#glow)"/>
+  <circle cx="1260" cy="680" r="340" fill="#ff9f45" opacity="0.16"/>
+  <text x="800" y="430" text-anchor="middle" fill="#f4f7fb" font-family="Segoe UI, Arial" font-size="84" font-weight="700">DJ MANAGEMENT</text>
+  <text x="800" y="500" text-anchor="middle" fill="#bfd0e2" font-family="Segoe UI, Arial" font-size="34">Music That Moves Your Event</text>
+</svg>

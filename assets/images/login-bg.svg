@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Login background">
+  <rect width="1600" height="900" fill="#0c1624"/>
+  <g opacity="0.35" fill="none" stroke="#1de3cf" stroke-width="2">
+    <circle cx="220" cy="180" r="120"/>
+    <circle cx="420" cy="300" r="180"/>
+    <circle cx="1200" cy="650" r="240"/>
+    <circle cx="1380" cy="250" r="140"/>
+  </g>
+  <text x="800" y="470" text-anchor="middle" fill="#f4f7fb" font-family="Segoe UI, Arial" font-size="70" font-weight="700">Welcome Back</text>
+</svg>

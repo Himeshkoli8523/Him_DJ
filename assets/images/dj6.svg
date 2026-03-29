@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="DJ image placeholder">
+  <rect width="800" height="600" fill="#12283b"/>
+  <circle cx="400" cy="230" r="90" fill="#1de3cf" opacity="0.28"/>
+  <rect x="220" y="350" width="360" height="38" rx="8" fill="#2b475d"/>
+  <text x="400" y="540" text-anchor="middle" fill="#bfd0e2" font-family="Segoe UI, Arial" font-size="44" font-weight="700">DJ PROFILE</text>
+</svg>
